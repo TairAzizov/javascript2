@@ -87,14 +87,14 @@ switch (time) {
   break
 }
 
-var numberFirst = prompt ("Введите первое число")
-var numberMiddle = prompt ("Введите второе число")
-var numberLast = prompt("Введите ваше третье число")
+var numberFirst = +prompt ("Введите первое число")
+var numberMiddle = +prompt ("Введите второе число")
+var numberLast = +prompt("Введите ваше третье число")
 
 if(numberFirst > numberMiddle && numberFirst < numberLast || numberFirst < numberMiddle && numberFirst > numberLast) {
-alert("Среднее число: " + numberFirst)
+    alert("Ваше среднее число " + numberFirst)
 }else if(numberMiddle > numberFirst && numberMiddle < numberLast || numberMiddle < numberFirst && numberMiddle > numberLast) {
-alert("Среднее число: " + numberMiddle)
-}else {
-alert("Среднее число: " + numberLast)
+    alert("Ваше среднее число " + numberMiddle)
+}else if(numberLast > numberFirst && numberLast < numberMiddle || numberLast < numberFirst && numberLast > numberMiddle) {
+    alert("Ваше среднее число " + numberLast)
 }
